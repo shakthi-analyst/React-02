@@ -1,0 +1,59 @@
+a {
+  text-decoration: none;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  background-color: antiquewhite;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around !important;
+  width: 100%;
+
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 15px;
+  font-size: 30px;
+  font-weight: 500;
+  color: rgb(131, 3, 136);
+}
+
+.banner {
+  display: flex;
+  background-color: rgb(159, 83, 161, 0.884);
+}
+
+.right {
+  width: 50%;
+  padding: 20px;
+}
+
+.right h1 {
+  font-size: 40px;
+  color: blanchedalmond;
+}
+
+.right h3 {
+  font-size: 20px;
+  color: blanchedalmond;
+  display: flex;
+}
+
+.right p {
+  font-size: 20px;
+  margin-top: 15px;
+  color: rgb(115, 8, 255);
+}
+
+.right a {
+  margin-top: 20px;
+  display: inline-block;
+  background-color: rgb(255, 255, 252);
+  padding: 14px;
+  border-radius: 3px;
+}
